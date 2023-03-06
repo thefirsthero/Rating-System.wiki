@@ -8,3 +8,6 @@ Welcome to our python_project wiki!
 ## Dataflow Diagram
 
 ![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/dfd.png)
+
+## Usecase Diagram
+![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/Use%20Case%20Diagram.png)
