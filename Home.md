@@ -5,4 +5,6 @@ Welcome to our python_project wiki!
 
 ![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/Jam-Diagrams.png)
 
-## Other Diagrams...
+## Dataflow Diagram
+
+![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/dfd.png)
