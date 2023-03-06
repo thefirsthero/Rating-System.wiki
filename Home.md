@@ -3,3 +3,6 @@ Welcome to our python_project wiki!
 # Please find below our documentation:
 ## Desired User Journey
 
+![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/Jam-Diagrams.png)
+
+## Other Diagrams...
