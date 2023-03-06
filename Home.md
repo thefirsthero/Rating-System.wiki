@@ -11,3 +11,6 @@ Welcome to our python_project wiki!
 
 ## Usecase Diagram
 ![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/Use%20Case%20Diagram.png)
+
+## SRS Diagram
+![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/srs.png)
