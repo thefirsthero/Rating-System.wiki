@@ -14,3 +14,6 @@ Welcome to our python_project wiki!
 
 ## SRS Diagram
 ![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/srs.png)
+
+## ERD Diagram
+![](https://github.com/vukosimoyane/python_project/blob/pre/wiki/images/erd.png)
